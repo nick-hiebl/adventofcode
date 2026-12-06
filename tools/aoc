@@ -13,6 +13,12 @@ def create_python_directory():
   open('s.txt', 'a').close()
   open('s2.txt', 'a').close()
 
+def create_js_directory():
+  shutil.copyfile(ABSOLUTE_TOOLS_PATH + '/main.js', './main.js')
+  open('r.txt', 'a').close()
+  open('s.txt', 'a').close()
+  open('s2.txt', 'a').close()
+
 if __name__ == '__main__':
   if len(sys.argv) != 3:
     raise ValueError('Expected 3 arguments, e.g.: aoc <day00> <py|js>')
@@ -22,8 +28,8 @@ if __name__ == '__main__':
   if not re.match(r'^day[0-9]{2}$', folder_name):
     raise ValueError('Expected second argument (folder name) to be of the form: day01')
 
-  if not lang in ('py'):
-    raise NotImplementedError('Language {} not implemented'.formated(lang))
+  if not lang in ('py', 'js'):
+    raise NotImplementedError('Language {} not implemented'.format(lang))
 
   if os.path.isdir('./{}'.format(folder_name)):
     raise AssertionError('Folder already exists: {}'.format(folder_name))
@@ -33,3 +39,5 @@ if __name__ == '__main__':
 
   if lang == 'py':
     create_python_directory()
+  elif lang == 'js':
+    create_js_directory()

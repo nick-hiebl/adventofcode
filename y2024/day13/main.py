@@ -2,7 +2,7 @@ from utils import *
 import re
 from queue import PriorityQueue
 import math
-import numpy as np
+# import numpy as np
 from sympy import symbols, solve
 
 def processInput(data):

@@ -1,0 +1,3866 @@
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/19a28e91d53c4f44b7fcc01897baa9d2-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/19a28e91d53c4f44b7fcc01897baa9d2-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 26 RHS
+At line 31 BOUNDS
+At line 38 ENDATA
+Problem MODEL has 4 rows, 6 columns and 10 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 2 (-2) rows, 4 (-2) columns and 6 (-4) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 3.994764e-05 ( 0.003994764%) - largest zero change 0
+0  Obj 5.0000587 Primal inf 8.999998 (2)
+2  Obj 10.000188
+Optimal - objective value 10
+After Postsolve, objective 10, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 10 - 2 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/bd142d13d5e344f79ed7b3bb3c544ee5-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/bd142d13d5e344f79ed7b3bb3c544ee5-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 31 RHS
+At line 37 BOUNDS
+At line 43 ENDATA
+Problem MODEL has 5 rows, 5 columns and 15 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-5) columns and 0 (-15) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 12
+After Postsolve, objective 12, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 12 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/336c7618962d4cbcba1818b5904c285d-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/336c7618962d4cbcba1818b5904c285d-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 31 RHS
+At line 38 BOUNDS
+At line 43 ENDATA
+Problem MODEL has 6 rows, 4 columns and 15 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-4) columns and 0 (-15) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 11
+After Postsolve, objective 11, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 11 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/8e612729acc44fe1ab931bc9b1e30b0b-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/8e612729acc44fe1ab931bc9b1e30b0b-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 37 RHS
+At line 44 BOUNDS
+At line 52 ENDATA
+Problem MODEL has 6 rows, 7 columns and 18 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 4 (-2) rows, 5 (-2) columns and 12 (-6) elements
+0  Obj 43 Primal inf 84.999996 (4)
+5  Obj 80
+Optimal - objective value 80
+After Postsolve, objective 80, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 80 - 5 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1b52a7a47a604e59bf4cf2601948b481-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1b52a7a47a604e59bf4cf2601948b481-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 69 RHS
+At line 79 BOUNDS
+At line 90 ENDATA
+Problem MODEL has 9 rows, 10 columns and 44 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 6 (-3) rows, 7 (-3) columns and 23 (-21) elements
+0  Obj 143.9 Primal inf 286.1 (6)
+7  Obj 240.6
+Optimal - objective value 240.6
+After Postsolve, objective 240.6, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 240.6 - 7 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/33bca3b5dc62400dbe2e808eec027129-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/33bca3b5dc62400dbe2e808eec027129-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 76 RHS
+At line 87 BOUNDS
+At line 97 ENDATA
+Problem MODEL has 10 rows, 9 columns and 51 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-9) columns and 0 (-51) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 99
+After Postsolve, objective 99, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 99 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f235bb3c398c45fcace6d076c4bb5083-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f235bb3c398c45fcace6d076c4bb5083-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 18 RHS
+At line 23 BOUNDS
+At line 26 ENDATA
+Problem MODEL has 4 rows, 2 columns and 6 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-2) columns and 0 (-6) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 25
+After Postsolve, objective 25, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 25 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/113bee33e7a54ffcb003feb2ded8acba-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/113bee33e7a54ffcb003feb2ded8acba-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 25 RHS
+At line 30 BOUNDS
+At line 36 ENDATA
+Problem MODEL has 4 rows, 5 columns and 10 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-5) columns and 0 (-10) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 198
+After Postsolve, objective 198, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 198 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/cd3ab9a0d12949f8ae5742df28e91a93-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/cd3ab9a0d12949f8ae5742df28e91a93-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 49 RHS
+At line 58 BOUNDS
+At line 65 ENDATA
+Problem MODEL has 8 rows, 6 columns and 29 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-8) rows, 0 (-6) columns and 0 (-29) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 55
+After Postsolve, objective 55, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 55 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3461da0a0b634cfc84dbf9ab07e9d4a5-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3461da0a0b634cfc84dbf9ab07e9d4a5-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 70 RHS
+At line 79 BOUNDS
+At line 90 ENDATA
+Problem MODEL has 8 rows, 10 columns and 46 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 7 (-1) rows, 9 (-1) columns and 29 (-17) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00044133758 ( 0.044133758%) - largest zero change 0
+0  Obj 4 Primal inf 239.99999 (7)
+9  Obj 77.010283
+Optimal - objective value 77
+After Postsolve, objective 77, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 77 - 9 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6d76d9aaaedd4e30a32ff137c595cda6-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6d76d9aaaedd4e30a32ff137c595cda6-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 30 RHS
+At line 36 BOUNDS
+At line 42 ENDATA
+Problem MODEL has 5 rows, 5 columns and 14 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-5) columns and 0 (-14) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 169
+After Postsolve, objective 169, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 169 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3e8b0fbd26884f3a88977c015a8fec10-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3e8b0fbd26884f3a88977c015a8fec10-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 70 RHS
+At line 80 BOUNDS
+At line 91 ENDATA
+Problem MODEL has 9 rows, 10 columns and 45 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 7 (-2) rows, 8 (-2) columns and 30 (-15) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00088267517 ( 0.088267517%) - largest zero change 0.00038107966
+0  Obj 41 Primal inf 271.99999 (7)
+8  Obj 100.02502
+Optimal - objective value 100
+After Postsolve, objective 100, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 100 - 8 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/54498c31e0744661b9b9670f9b66c771-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/54498c31e0744661b9b9670f9b66c771-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 18 RHS
+At line 23 BOUNDS
+At line 26 ENDATA
+Problem MODEL has 4 rows, 2 columns and 6 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-2) columns and 0 (-6) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 11
+After Postsolve, objective 11, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 11 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/114aa9260b214c36a2b4c042218cb373-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/114aa9260b214c36a2b4c042218cb373-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 62 RHS
+At line 72 BOUNDS
+At line 81 ENDATA
+Problem MODEL has 9 rows, 8 columns and 39 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-9) rows, 0 (-8) columns and 0 (-39) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 84
+After Postsolve, objective 84, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 84 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1c9bf8b694e0449191cf06a7094d18fb-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1c9bf8b694e0449191cf06a7094d18fb-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 53 RHS
+At line 63 BOUNDS
+At line 71 ENDATA
+Problem MODEL has 9 rows, 7 columns and 31 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-9) rows, 0 (-7) columns and 0 (-31) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 206
+After Postsolve, objective 206, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 206 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/07696860e1834b728f9b81acff440bf3-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/07696860e1834b728f9b81acff440bf3-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 30 RHS
+At line 35 BOUNDS
+At line 42 ENDATA
+Problem MODEL has 4 rows, 6 columns and 14 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-1) rows, 4 (-2) columns and 9 (-5) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 9.0605467e-05 ( 0.0090605467%) - largest zero change 0
+0  Obj 32 Primal inf 129 (3)
+3  Obj 76.003856
+Optimal - objective value 76
+After Postsolve, objective 76, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 76 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/5474a915cf3b4888a799af0dacf2e3fd-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/5474a915cf3b4888a799af0dacf2e3fd-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 39 RHS
+At line 46 BOUNDS
+At line 54 ENDATA
+Problem MODEL has 6 rows, 7 columns and 20 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-7) columns and 0 (-20) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 52
+After Postsolve, objective 52, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 52 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/281f8b48d2384152a92b202cc2e65586-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/281f8b48d2384152a92b202cc2e65586-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 55 RHS
+At line 63 BOUNDS
+At line 72 ENDATA
+Problem MODEL has 7 rows, 8 columns and 34 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-4) rows, 3 (-5) columns and 9 (-25) elements
+0  Obj 63 Primal inf 139 (3)
+3  Obj 99
+Optimal - objective value 99
+After Postsolve, objective 99, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 99 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a55031b0254648f79406fb4f9aa70390-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a55031b0254648f79406fb4f9aa70390-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 33 RHS
+At line 40 BOUNDS
+At line 46 ENDATA
+Problem MODEL has 6 rows, 5 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-5) columns and 0 (-16) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 57
+After Postsolve, objective 57, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 57 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0616f6f346824bbc97aba476d06c37b2-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0616f6f346824bbc97aba476d06c37b2-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 24 RHS
+At line 29 BOUNDS
+At line 35 ENDATA
+Problem MODEL has 4 rows, 5 columns and 9 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-5) columns and 0 (-9) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 56
+After Postsolve, objective 56, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 56 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/4582de8679554ee4b961b4595e73beb6-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/4582de8679554ee4b961b4595e73beb6-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 67 RHS
+At line 77 BOUNDS
+At line 88 ENDATA
+Problem MODEL has 9 rows, 10 columns and 42 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 5 (-4) rows, 6 (-4) columns and 16 (-26) elements
+0  Obj 196.9 Primal inf 34.199997 (5) Dual inf 0.999999 (1)
+5  Obj 219
+Optimal - objective value 219
+After Postsolve, objective 219, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 219 - 5 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e1831f652d3746a986360c47872c1a4d-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e1831f652d3746a986360c47872c1a4d-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 57 RHS
+At line 66 BOUNDS
+At line 75 ENDATA
+Problem MODEL has 8 rows, 8 columns and 35 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-8) rows, 0 (-8) columns and 0 (-35) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 91
+After Postsolve, objective 91, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 91 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ad6e985860574a0b97a841751798a55d-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ad6e985860574a0b97a841751798a55d-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 51 RHS
+At line 61 BOUNDS
+At line 69 ENDATA
+Problem MODEL has 9 rows, 7 columns and 29 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-9) rows, 0 (-7) columns and 0 (-29) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 73
+After Postsolve, objective 73, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 73 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/476b0e56d4a440cfa8d911c39290a73c-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/476b0e56d4a440cfa8d911c39290a73c-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 38 RHS
+At line 45 BOUNDS
+At line 53 ENDATA
+Problem MODEL has 6 rows, 7 columns and 19 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 2 (-4) rows, 3 (-4) columns and 6 (-13) elements
+0  Obj 58.1 Primal inf 2.1999985 (2) Dual inf 0.999999 (1)
+2  Obj 58
+Optimal - objective value 58
+After Postsolve, objective 58, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 58 - 2 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/027920de634f44fea89f91a0e0471bc0-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/027920de634f44fea89f91a0e0471bc0-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 30 RHS
+At line 36 BOUNDS
+At line 42 ENDATA
+Problem MODEL has 5 rows, 5 columns and 14 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-5) columns and 0 (-14) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 183
+After Postsolve, objective 183, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 183 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c6cbf00870ac459fa77aa2aa508e9761-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c6cbf00870ac459fa77aa2aa508e9761-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 36 RHS
+At line 44 BOUNDS
+At line 50 ENDATA
+Problem MODEL has 7 rows, 5 columns and 18 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-5) columns and 0 (-18) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 31
+After Postsolve, objective 31, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 31 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/d663e9c1c3824afa9904ce91c3f2bc2c-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/d663e9c1c3824afa9904ce91c3f2bc2c-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 90 RHS
+At line 101 BOUNDS
+At line 115 ENDATA
+Problem MODEL has 10 rows, 13 columns and 61 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 10 (0) rows, 13 (0) columns and 53 (-8) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 5.5502552e-05 ( 0.0055502552%) - largest zero change 0
+0  Obj 0 Primal inf 1966 (10)
+13  Obj 318.17768
+Optimal - objective value 318.16667
+Optimal objective 318.1666667 - 13 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c67f8fede0ae4ba887165eec419985ad-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c67f8fede0ae4ba887165eec419985ad-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 63 RHS
+At line 73 BOUNDS
+At line 83 ENDATA
+Problem MODEL has 9 rows, 9 columns and 39 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 7 (-2) rows, 8 (-1) columns and 24 (-15) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.0003994764 ( 0.03994764%) - largest zero change 0
+0  Obj 94.90498 Primal inf 164.3 (7)
+8  Obj 145.15517
+Optimal - objective value 145.14286
+After Postsolve, objective 145.14286, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 145.1428571 - 8 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3241d4745f9144cb8ef8116288c8bb65-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3241d4745f9144cb8ef8116288c8bb65-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 47 RHS
+At line 54 BOUNDS
+At line 63 ENDATA
+Problem MODEL has 6 rows, 8 columns and 27 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 6 (0) rows, 8 (0) columns and 27 (0) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 8.5707874e-05 ( 0.0085707874%) - largest zero change 0
+0  Obj 0 Primal inf 286 (6)
+7  Obj 85.002121
+Optimal - objective value 85
+Optimal objective 85 - 7 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/5af80c50aa044bd7bcbdb33cb2b9d486-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/5af80c50aa044bd7bcbdb33cb2b9d486-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 77 RHS
+At line 88 BOUNDS
+At line 100 ENDATA
+Problem MODEL has 10 rows, 11 columns and 50 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 8 (-2) rows, 9 (-2) columns and 36 (-14) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00044133758 ( 0.044133758%) - largest zero change 0.00035953311
+0  Obj 133.81715 Primal inf 400.70001 (8)
+10  Obj 219.03388
+Optimal - objective value 219
+After Postsolve, objective 219, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 219 - 10 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0cc5186abf1445c997212988515d97ed-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0cc5186abf1445c997212988515d97ed-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 38 RHS
+At line 46 BOUNDS
+At line 54 ENDATA
+Problem MODEL has 7 rows, 7 columns and 18 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-7) columns and 0 (-18) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 47
+After Postsolve, objective 47, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 47 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a1f2082399594cccb8a238940123060a-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a1f2082399594cccb8a238940123060a-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 62 RHS
+At line 72 BOUNDS
+At line 84 ENDATA
+Problem MODEL has 9 rows, 11 columns and 36 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 5 (-4) rows, 6 (-5) columns and 15 (-21) elements
+0  Obj 29.899999 Primal inf 106.3 (5)
+5  Obj 70.5
+Optimal - objective value 70.5
+After Postsolve, objective 70.5, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 70.5 - 5 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/729e1654827549d7aa98d5aa28ecc162-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/729e1654827549d7aa98d5aa28ecc162-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 45 RHS
+At line 52 BOUNDS
+At line 60 ENDATA
+Problem MODEL has 6 rows, 7 columns and 26 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-3) rows, 4 (-3) columns and 10 (-16) elements
+0  Obj 202 Primal inf 43.300001 (3)
+3  Obj 202
+Optimal - objective value 202
+After Postsolve, objective 202, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 202 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f6c60805ea9d48eaaf9f2e9df8918730-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f6c60805ea9d48eaaf9f2e9df8918730-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 33 RHS
+At line 40 BOUNDS
+At line 46 ENDATA
+Problem MODEL has 6 rows, 5 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-5) columns and 0 (-16) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 158
+After Postsolve, objective 158, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 158 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/d1d9e67a46124a0bb80edf3ea40020c7-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/d1d9e67a46124a0bb80edf3ea40020c7-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 38 RHS
+At line 46 BOUNDS
+At line 52 ENDATA
+Problem MODEL has 7 rows, 5 columns and 20 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-5) columns and 0 (-20) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 54
+After Postsolve, objective 54, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 54 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f2f266b6ebf744bf990e96cac28e045a-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f2f266b6ebf744bf990e96cac28e045a-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 34 RHS
+At line 40 BOUNDS
+At line 48 ENDATA
+Problem MODEL has 5 rows, 7 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-7) columns and 0 (-16) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 47
+After Postsolve, objective 47, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 47 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/37ec33f1fc5a4616bc60139972adcac3-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/37ec33f1fc5a4616bc60139972adcac3-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 22 RHS
+At line 28 BOUNDS
+At line 32 ENDATA
+Problem MODEL has 5 rows, 3 columns and 8 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-3) columns and 0 (-8) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 14
+After Postsolve, objective 14, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 14 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/22b1d920f76b49f993f6dbcde2433764-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/22b1d920f76b49f993f6dbcde2433764-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 27 RHS
+At line 32 BOUNDS
+At line 39 ENDATA
+Problem MODEL has 4 rows, 6 columns and 11 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-1) rows, 5 (-1) columns and 9 (-2) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 9.4100543e-05 ( 0.0094100543%) - largest zero change 0
+0  Obj 10 Primal inf 130 (3)
+3  Obj 60.003648
+Optimal - objective value 60
+After Postsolve, objective 60, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 60 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/758804707bc6468a811ba6e76d7d0444-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/758804707bc6468a811ba6e76d7d0444-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 58 RHS
+At line 67 BOUNDS
+At line 78 ENDATA
+Problem MODEL has 8 rows, 10 columns and 34 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 7 (-1) rows, 9 (-1) columns and 26 (-8) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00020469826 ( 0.020469826%) - largest zero change 0.00012741884
+0  Obj 17 Primal inf 187.99999 (7)
+9  Obj 91.504894
+Optimal - objective value 91.5
+After Postsolve, objective 91.5, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 91.5 - 9 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/959b06d433f146b1a7165056dfc7839f-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/959b06d433f146b1a7165056dfc7839f-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 80 RHS
+At line 91 BOUNDS
+At line 103 ENDATA
+Problem MODEL has 10 rows, 11 columns and 53 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-11) columns and 0 (-53) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 94
+After Postsolve, objective 94, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 94 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/8853d30bcc3c461e8fac04020ee2469f-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/8853d30bcc3c461e8fac04020ee2469f-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 42 RHS
+At line 49 BOUNDS
+At line 58 ENDATA
+Problem MODEL has 6 rows, 8 columns and 22 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-3) rows, 5 (-3) columns and 9 (-13) elements
+0  Obj 41 Primal inf 85.999997 (3)
+3  Obj 57
+Optimal - objective value 57
+After Postsolve, objective 57, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 57 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1095258e1ed14a7d95f726cc189b8070-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1095258e1ed14a7d95f726cc189b8070-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 70 RHS
+At line 80 BOUNDS
+At line 92 ENDATA
+Problem MODEL has 9 rows, 11 columns and 44 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 9 (0) rows, 11 (0) columns and 36 (-8) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 8.34963e-05 ( 0.00834963%) - largest zero change 0
+0  Obj 0 Primal inf 493 (9)
+10  Obj 102.33698
+Optimal - objective value 102.33333
+Optimal objective 102.3333333 - 10 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3a1594e2a9ad42ada841ca93c8ec7a10-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3a1594e2a9ad42ada841ca93c8ec7a10-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 36 RHS
+At line 43 BOUNDS
+At line 50 ENDATA
+Problem MODEL has 6 rows, 6 columns and 18 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-6) columns and 0 (-18) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 42
+After Postsolve, objective 42, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 42 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ac7f303a0bba42c0b713f1c21e19f1b2-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ac7f303a0bba42c0b713f1c21e19f1b2-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 22 RHS
+At line 28 BOUNDS
+At line 32 ENDATA
+Problem MODEL has 5 rows, 3 columns and 8 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-3) columns and 0 (-8) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 24
+After Postsolve, objective 24, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 24 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c110bb0d4798449fbf370e7f0d1d2f6d-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c110bb0d4798449fbf370e7f0d1d2f6d-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 33 RHS
+At line 39 BOUNDS
+At line 46 ENDATA
+Problem MODEL has 5 rows, 6 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-6) columns and 0 (-16) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 53
+After Postsolve, objective 53, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 53 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a29955d7869d4191a8ed7e847a7bfd71-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a29955d7869d4191a8ed7e847a7bfd71-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 89 RHS
+At line 100 BOUNDS
+At line 112 ENDATA
+Problem MODEL has 10 rows, 11 columns and 62 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-11) columns and 0 (-62) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 95
+After Postsolve, objective 95, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 95 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/088cd8b406ed43039d0125656e1b25fa-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/088cd8b406ed43039d0125656e1b25fa-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 57 RHS
+At line 66 BOUNDS
+At line 76 ENDATA
+Problem MODEL has 8 rows, 9 columns and 34 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 6 (-2) rows, 7 (-2) columns and 21 (-13) elements
+0  Obj 27 Primal inf 182.99999 (6)
+6  Obj 93
+Optimal - objective value 93
+After Postsolve, objective 93, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 93 - 6 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/372bcf7f35414e739dd5f74f46167aed-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/372bcf7f35414e739dd5f74f46167aed-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 34 RHS
+At line 42 BOUNDS
+At line 48 ENDATA
+Problem MODEL has 7 rows, 5 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-5) columns and 0 (-16) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 44
+After Postsolve, objective 44, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 44 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/692935d656304c0f81b6d9b438999f5c-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/692935d656304c0f81b6d9b438999f5c-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 35 RHS
+At line 42 BOUNDS
+At line 49 ENDATA
+Problem MODEL has 6 rows, 6 columns and 17 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-6) columns and 0 (-17) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 41
+After Postsolve, objective 41, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 41 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3a8c9357822d4da9a1c17272883768fa-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3a8c9357822d4da9a1c17272883768fa-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 96 RHS
+At line 107 BOUNDS
+At line 120 ENDATA
+Problem MODEL has 10 rows, 12 columns and 68 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 10 (0) rows, 12 (0) columns and 55 (-13) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 8.3991599e-05 ( 0.0083991599%) - largest zero change 0
+0  Obj 0 Primal inf 775 (10)
+10  Obj 129.1385
+Optimal - objective value 129.13333
+Optimal objective 129.1333333 - 10 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7f6df211b9eb4fa1b52d668edd60f171-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7f6df211b9eb4fa1b52d668edd60f171-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 65 RHS
+At line 76 BOUNDS
+At line 85 ENDATA
+Problem MODEL has 10 rows, 8 columns and 41 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-8) columns and 0 (-41) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 92
+After Postsolve, objective 92, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 92 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7eb4bc631df64bae8df1cea888cb6eb5-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7eb4bc631df64bae8df1cea888cb6eb5-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 40 RHS
+At line 48 BOUNDS
+At line 55 ENDATA
+Problem MODEL has 7 rows, 6 columns and 21 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-6) columns and 0 (-21) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 70
+After Postsolve, objective 70, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 70 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c4f0c6b6baad4ba1a4794fcb2df75a6e-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c4f0c6b6baad4ba1a4794fcb2df75a6e-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 51 RHS
+At line 59 BOUNDS
+At line 69 ENDATA
+Problem MODEL has 7 rows, 9 columns and 29 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 5 (-2) rows, 7 (-2) columns and 21 (-8) elements
+0  Obj 46 Primal inf 198 (5)
+6  Obj 100
+Optimal - objective value 100
+After Postsolve, objective 100, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 100 - 6 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/81eed75f5de0415faf6e3d4760b2576b-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/81eed75f5de0415faf6e3d4760b2576b-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 40 RHS
+At line 48 BOUNDS
+At line 54 ENDATA
+Problem MODEL has 7 rows, 5 columns and 22 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-5) columns and 0 (-22) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 39
+After Postsolve, objective 39, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 39 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/bc1c44c4487241dba0cfeb0a4d0e2c35-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/bc1c44c4487241dba0cfeb0a4d0e2c35-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 78 RHS
+At line 89 BOUNDS
+At line 99 ENDATA
+Problem MODEL has 10 rows, 9 columns and 53 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-9) columns and 0 (-53) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 70
+After Postsolve, objective 70, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 70 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e4b874728c174b6098ae7d205928a339-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e4b874728c174b6098ae7d205928a339-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 23 RHS
+At line 28 BOUNDS
+At line 33 ENDATA
+Problem MODEL has 4 rows, 4 columns and 9 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-4) columns and 0 (-9) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 172
+After Postsolve, objective 172, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 172 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/cb40749a47f44c4eb0372176ac35d64f-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/cb40749a47f44c4eb0372176ac35d64f-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 29 RHS
+At line 35 BOUNDS
+At line 41 ENDATA
+Problem MODEL has 5 rows, 5 columns and 13 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-5) columns and 0 (-13) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 229
+After Postsolve, objective 229, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 229 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/4395240b3e0f4b7ea1a5df6689702940-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/4395240b3e0f4b7ea1a5df6689702940-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 22 RHS
+At line 28 BOUNDS
+At line 32 ENDATA
+Problem MODEL has 5 rows, 3 columns and 8 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-3) columns and 0 (-8) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 51
+After Postsolve, objective 51, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 51 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/de53ebd082d2454981aca13d6158d50f-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/de53ebd082d2454981aca13d6158d50f-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 18 RHS
+At line 23 BOUNDS
+At line 26 ENDATA
+Problem MODEL has 4 rows, 2 columns and 6 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-2) columns and 0 (-6) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 1
+After Postsolve, objective 1, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 1 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1d63d27897514af6830dfb12b004effd-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1d63d27897514af6830dfb12b004effd-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 65 RHS
+At line 74 BOUNDS
+At line 84 ENDATA
+Problem MODEL has 8 rows, 9 columns and 42 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 7 (-1) rows, 8 (-1) columns and 29 (-13) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00035008642 ( 0.035008642%) - largest zero change 0.00017976656
+0  Obj 18 Primal inf 172.99999 (7)
+7  Obj 69.00882
+Optimal - objective value 69
+After Postsolve, objective 69, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 69 - 7 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/17b620bba63a4ecb885a24a5f03a0dca-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/17b620bba63a4ecb885a24a5f03a0dca-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 32 RHS
+At line 39 BOUNDS
+At line 44 ENDATA
+Problem MODEL has 6 rows, 4 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-4) columns and 0 (-16) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 33
+After Postsolve, objective 33, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 33 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/608378feb17f4bfc91e239b44a6dd86b-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/608378feb17f4bfc91e239b44a6dd86b-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 60 RHS
+At line 70 BOUNDS
+At line 79 ENDATA
+Problem MODEL has 9 rows, 8 columns and 37 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-9) rows, 0 (-8) columns and 0 (-37) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 262
+After Postsolve, objective 262, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 262 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/43d9e39e341d4ef79ae8a800ae93fe2a-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/43d9e39e341d4ef79ae8a800ae93fe2a-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 76 RHS
+At line 87 BOUNDS
+At line 99 ENDATA
+Problem MODEL has 10 rows, 11 columns and 49 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-11) columns and 0 (-49) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 96
+After Postsolve, objective 96, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 96 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/568ce9d7ab7e42d8b588b1f4c1aaf6f8-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/568ce9d7ab7e42d8b588b1f4c1aaf6f8-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 49 RHS
+At line 58 BOUNDS
+At line 67 ENDATA
+Problem MODEL has 8 rows, 8 columns and 27 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-8) rows, 0 (-8) columns and 0 (-27) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 68
+After Postsolve, objective 68, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 68 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ee34702dc4fe4e53adc1066fb7381722-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ee34702dc4fe4e53adc1066fb7381722-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 60 RHS
+At line 70 BOUNDS
+At line 79 ENDATA
+Problem MODEL has 9 rows, 8 columns and 37 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 5 (-4) rows, 4 (-4) columns and 17 (-20) elements
+0  Obj 40 Primal inf 82.999995 (5)
+4  Obj 56
+Optimal - objective value 56
+After Postsolve, objective 56, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 56 - 4 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/74465e0675a14674b74bbd039ad0db50-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/74465e0675a14674b74bbd039ad0db50-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 36 RHS
+At line 42 BOUNDS
+At line 50 ENDATA
+Problem MODEL has 5 rows, 7 columns and 18 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 4 (-1) rows, 6 (-1) columns and 12 (-6) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 7.989528e-05 ( 0.007989528%) - largest zero change 0
+0  Obj 18 Primal inf 113 (4)
+5  Obj 62.336084
+Optimal - objective value 62.333333
+After Postsolve, objective 62.333333, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 62.33333333 - 5 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a9740fb9b150403fbb9517a365f4e172-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a9740fb9b150403fbb9517a365f4e172-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 54 RHS
+At line 63 BOUNDS
+At line 71 ENDATA
+Problem MODEL has 8 rows, 7 columns and 33 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-5) rows, 3 (-4) columns and 9 (-24) elements
+0  Obj 45 Primal inf 29.999997 (3)
+3  Obj 58
+Optimal - objective value 58
+After Postsolve, objective 58, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 58 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/2d8a285fe4e24aea9153e7e26861c735-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/2d8a285fe4e24aea9153e7e26861c735-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 33 RHS
+At line 39 BOUNDS
+At line 46 ENDATA
+Problem MODEL has 5 rows, 6 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 5 (0) rows, 6 (0) columns and 16 (0) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 2.9901764e-05 ( 0.0029901764%) - largest zero change 0
+0  Obj 0 Primal inf 174 (5)
+5  Obj 61.001004
+Optimal - objective value 61
+Optimal objective 61 - 5 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/77aa40ab6a0b4ffea8518b90cbfbad55-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/77aa40ab6a0b4ffea8518b90cbfbad55-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 65 RHS
+At line 74 BOUNDS
+At line 84 ENDATA
+Problem MODEL has 8 rows, 9 columns and 42 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 7 (-1) rows, 9 (0) columns and 30 (-12) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00045302733 ( 0.045302733%) - largest zero change 0
+0  Obj 50.901491 Primal inf 459.2 (7)
+8  Obj 194.52272
+Optimal - objective value 194.5
+After Postsolve, objective 194.5, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 194.5 - 8 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/5e4fb57055b042b9b4da6c874f6ccf0c-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/5e4fb57055b042b9b4da6c874f6ccf0c-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 27 RHS
+At line 33 BOUNDS
+At line 39 ENDATA
+Problem MODEL has 5 rows, 5 columns and 11 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-5) columns and 0 (-11) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 52
+After Postsolve, objective 52, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 52 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e23f8e99ac3f4024b99169aa3815b2b5-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e23f8e99ac3f4024b99169aa3815b2b5-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 74 RHS
+At line 85 BOUNDS
+At line 96 ENDATA
+Problem MODEL has 10 rows, 10 columns and 48 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 8 (-2) rows, 8 (-2) columns and 33 (-15) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.0007989528 ( 0.07989528%) - largest zero change 0
+0  Obj 28.00079 Primal inf 425.99999 (8)
+9  Obj 133.02438
+Optimal - objective value 133
+After Postsolve, objective 133, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 133 - 9 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c65a3713d81e4477a6fe3f4f8ddbcddb-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c65a3713d81e4477a6fe3f4f8ddbcddb-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 67 RHS
+At line 77 BOUNDS
+At line 87 ENDATA
+Problem MODEL has 9 rows, 9 columns and 43 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 8 (-1) rows, 8 (-1) columns and 35 (-8) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00045302733 ( 0.045302733%) - largest zero change 0
+0  Obj 2 Primal inf 330.99999 (8)
+9  Obj 80.013365
+Optimal - objective value 80
+After Postsolve, objective 80, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 80 - 9 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a0f41279fbab45d0ab93deba50c30609-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a0f41279fbab45d0ab93deba50c30609-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 83 RHS
+At line 93 BOUNDS
+At line 105 ENDATA
+Problem MODEL has 9 rows, 11 columns and 57 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 9 (0) rows, 11 (0) columns and 50 (-7) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 7.9234384e-05 ( 0.0079234384%) - largest zero change 0
+0  Obj 0 Primal inf 554 (9)
+10  Obj 103.00287
+Optimal - objective value 103
+Optimal objective 103 - 10 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/9d4ec082b10140af996513e5518cbc59-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/9d4ec082b10140af996513e5518cbc59-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 63 RHS
+At line 72 BOUNDS
+At line 83 ENDATA
+Problem MODEL has 8 rows, 10 columns and 39 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 7 (-1) rows, 9 (-1) columns and 33 (-6) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00070017284 ( 0.070017284%) - largest zero change 7.2697507e-05
+0  Obj 108.9252 Primal inf 816.50001 (7)
+10  Obj 280.07687
+Optimal - objective value 280
+After Postsolve, objective 280, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 280 - 10 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/931558f5c8f5494bb2c1ec1a884f07d6-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/931558f5c8f5494bb2c1ec1a884f07d6-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 67 RHS
+At line 77 BOUNDS
+At line 87 ENDATA
+Problem MODEL has 9 rows, 9 columns and 43 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 6 (-3) rows, 6 (-3) columns and 22 (-21) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00047050271 ( 0.047050271%) - largest zero change 0
+0  Obj 29.002421 Primal inf 47.899995 (6) Dual inf 0.9995285 (1)
+4  Obj 51.007541
+Optimal - objective value 51
+After Postsolve, objective 51, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 51 - 4 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/9575cbc22cbe48abb29cd9b0b4f252fb-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/9575cbc22cbe48abb29cd9b0b4f252fb-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 71 RHS
+At line 80 BOUNDS
+At line 91 ENDATA
+Problem MODEL has 8 rows, 10 columns and 47 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 7 (-1) rows, 9 (-1) columns and 31 (-16) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00051174564 ( 0.051174564%) - largest zero change 6.3709421e-05
+0  Obj 17 Primal inf 278.99999 (7)
+8  Obj 87.019664
+Optimal - objective value 87
+After Postsolve, objective 87, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 87 - 8 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6ca30da158a74b3da90786682fc62648-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6ca30da158a74b3da90786682fc62648-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 18 RHS
+At line 23 BOUNDS
+At line 26 ENDATA
+Problem MODEL has 4 rows, 2 columns and 6 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-2) columns and 0 (-6) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 25
+After Postsolve, objective 25, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 25 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/30850aef1145446a82092fd5829911ba-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/30850aef1145446a82092fd5829911ba-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 33 RHS
+At line 40 BOUNDS
+At line 46 ENDATA
+Problem MODEL has 6 rows, 5 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-5) columns and 0 (-16) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 52
+After Postsolve, objective 52, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 52 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1411321cb5f647ad9b6d4f286591ad2b-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/1411321cb5f647ad9b6d4f286591ad2b-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 95 RHS
+At line 106 BOUNDS
+At line 119 ENDATA
+Problem MODEL has 10 rows, 12 columns and 67 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 7 (-3) rows, 9 (-3) columns and 31 (-36) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00044133758 ( 0.044133758%) - largest zero change 0.00017124603
+0  Obj 75 Primal inf 210.99999 (7)
+8  Obj 118.68039
+Optimal - objective value 118.66667
+After Postsolve, objective 118.66667, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 118.6666667 - 8 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/9b12ec86910d461fb2d77fced44837d8-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/9b12ec86910d461fb2d77fced44837d8-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 58 RHS
+At line 68 BOUNDS
+At line 78 ENDATA
+Problem MODEL has 9 rows, 9 columns and 34 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 8 (-1) rows, 8 (-1) columns and 30 (-4) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00070017284 ( 0.070017284%) - largest zero change 0.00026694084
+0  Obj 36.002109 Primal inf 179.69999 (8)
+8  Obj 102.02045
+Optimal - objective value 102
+After Postsolve, objective 102, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 102 - 8 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f4fe3c946e9c49b58079532364b51376-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f4fe3c946e9c49b58079532364b51376-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 22 RHS
+At line 28 BOUNDS
+At line 32 ENDATA
+Problem MODEL has 5 rows, 3 columns and 8 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-3) columns and 0 (-8) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 53
+After Postsolve, objective 53, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 53 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/fed7ae99e9fa4e16b40d458d9f145683-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/fed7ae99e9fa4e16b40d458d9f145683-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 47 RHS
+At line 55 BOUNDS
+At line 65 ENDATA
+Problem MODEL has 7 rows, 9 columns and 25 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 5 (-2) rows, 7 (-2) columns and 18 (-7) elements
+0  Obj 16 Primal inf 177 (5)
+7  Obj 73.75
+Optimal - objective value 73.75
+After Postsolve, objective 73.75, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 73.75 - 7 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/38dabe00f5b043d88339f76bcff09239-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/38dabe00f5b043d88339f76bcff09239-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 42 RHS
+At line 50 BOUNDS
+At line 57 ENDATA
+Problem MODEL has 7 rows, 6 columns and 23 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-6) columns and 0 (-23) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 239
+After Postsolve, objective 239, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 239 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/bfc793f916604a11a71ba430d0ecf128-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/bfc793f916604a11a71ba430d0ecf128-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 65 RHS
+At line 75 BOUNDS
+At line 84 ENDATA
+Problem MODEL has 9 rows, 8 columns and 42 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 2 (-7) rows, 3 (-5) columns and 6 (-36) elements
+0  Obj 78 Primal inf 13.999998 (2) Dual inf 0.999999 (1)
+2  Obj 72
+Optimal - objective value 72
+After Postsolve, objective 72, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 72 - 2 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/44f09c6514744b12a56adbf2464aba55-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/44f09c6514744b12a56adbf2464aba55-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 32 RHS
+At line 38 BOUNDS
+At line 46 ENDATA
+Problem MODEL has 5 rows, 7 columns and 14 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 4 (-1) rows, 6 (-1) columns and 12 (-2) elements
+0  Obj 30 Primal inf 93.999996 (4)
+6  Obj 71
+Optimal - objective value 71
+After Postsolve, objective 71, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 71 - 6 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/daafb14a7167434185add122801fa1ed-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/daafb14a7167434185add122801fa1ed-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 40 RHS
+At line 48 BOUNDS
+At line 55 ENDATA
+Problem MODEL has 7 rows, 6 columns and 21 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-6) columns and 0 (-21) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 45
+After Postsolve, objective 45, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 45 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b5407827ffa44d33a5e2e7cf56efd56a-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b5407827ffa44d33a5e2e7cf56efd56a-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 33 RHS
+At line 40 BOUNDS
+At line 45 ENDATA
+Problem MODEL has 6 rows, 4 columns and 17 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-4) columns and 0 (-17) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 42
+After Postsolve, objective 42, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 42 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/55367b5d19f348ba83cb23b81bf84b70-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/55367b5d19f348ba83cb23b81bf84b70-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 36 RHS
+At line 42 BOUNDS
+At line 50 ENDATA
+Problem MODEL has 5 rows, 7 columns and 18 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 1 (-4) rows, 2 (-5) columns and 2 (-16) elements
+0  Obj 16 Primal inf 7.999999 (1)
+1  Obj 20
+Optimal - objective value 20
+After Postsolve, objective 20, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 20 - 1 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/496ac2170de24a8e846935f1621743a8-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/496ac2170de24a8e846935f1621743a8-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 48 RHS
+At line 56 BOUNDS
+At line 64 ENDATA
+Problem MODEL has 7 rows, 7 columns and 28 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-7) columns and 0 (-28) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 82
+After Postsolve, objective 82, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 82 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6a56af3a518c47abbb019da42c9ab231-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6a56af3a518c47abbb019da42c9ab231-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 35 RHS
+At line 41 BOUNDS
+At line 49 ENDATA
+Problem MODEL has 5 rows, 7 columns and 17 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-2) rows, 5 (-2) columns and 10 (-7) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 7.902609e-05 ( 0.007902609%) - largest zero change 0
+0  Obj 144.00023 Primal inf 121 (3)
+3  Obj 186.00299
+Optimal - objective value 186
+After Postsolve, objective 186, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 186 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/71e0decf6c2a479090e437f65a6f57a7-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/71e0decf6c2a479090e437f65a6f57a7-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 95 RHS
+At line 106 BOUNDS
+At line 119 ENDATA
+Problem MODEL has 10 rows, 12 columns and 67 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 9 (-1) rows, 12 (0) columns and 54 (-13) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00047050271 ( 0.047050271%) - largest zero change 0
+0  Obj 0 Primal inf 470.99999 (9)
+11  Obj 100.01509
+Optimal - objective value 100
+After Postsolve, objective 100, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 100 - 11 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/cdf16fc44eb54b6ebc07764bc9debda6-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/cdf16fc44eb54b6ebc07764bc9debda6-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 87 RHS
+At line 98 BOUNDS
+At line 109 ENDATA
+Problem MODEL has 10 rows, 10 columns and 61 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 1 (-9) rows, 2 (-8) columns and 2 (-59) elements
+0  Obj 64 Primal inf 4.399999 (1)
+1  Obj 66.2
+Optimal - objective value 66.2
+After Postsolve, objective 66.2, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 66.2 - 1 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/72617c5c45e44bea9b56f99555035783-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/72617c5c45e44bea9b56f99555035783-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 21 RHS
+At line 26 BOUNDS
+At line 30 ENDATA
+Problem MODEL has 4 rows, 3 columns and 8 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-3) columns and 0 (-8) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 44
+After Postsolve, objective 44, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 44 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3e547ebc2e87427c976f82c60ae0f053-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3e547ebc2e87427c976f82c60ae0f053-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 22 RHS
+At line 27 BOUNDS
+At line 31 ENDATA
+Problem MODEL has 4 rows, 3 columns and 9 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-3) columns and 0 (-9) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 4
+After Postsolve, objective 4, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 4 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/128eb845b30c4a4b9bf19d313e451e39-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/128eb845b30c4a4b9bf19d313e451e39-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 29 RHS
+At line 34 BOUNDS
+At line 41 ENDATA
+Problem MODEL has 4 rows, 6 columns and 13 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-6) columns and 0 (-13) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 65
+After Postsolve, objective 65, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 65 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/fb4418620cb841adbd8e571d55cd9d6a-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/fb4418620cb841adbd8e571d55cd9d6a-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 25 RHS
+At line 30 BOUNDS
+At line 36 ENDATA
+Problem MODEL has 4 rows, 5 columns and 10 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-5) columns and 0 (-10) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 53
+After Postsolve, objective 53, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 53 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3926a4a6660e4af798093dfd5ec33d33-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3926a4a6660e4af798093dfd5ec33d33-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 26 RHS
+At line 32 BOUNDS
+At line 37 ENDATA
+Problem MODEL has 5 rows, 4 columns and 11 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-4) columns and 0 (-11) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 162
+After Postsolve, objective 162, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 162 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7598a837d3774dd7abd813c069d94096-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7598a837d3774dd7abd813c069d94096-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 59 RHS
+At line 69 BOUNDS
+At line 78 ENDATA
+Problem MODEL has 9 rows, 8 columns and 36 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 8 (-1) rows, 8 (0) columns and 29 (-7) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00058674126 ( 0.058674126%) - largest zero change 0
+0  Obj 0 Primal inf 396.99999 (8)
+8  Obj 108.02317
+Optimal - objective value 108
+After Postsolve, objective 108, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 108 - 8 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/d86b5f2314074217884dc795a06731c0-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/d86b5f2314074217884dc795a06731c0-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 57 RHS
+At line 65 BOUNDS
+At line 75 ENDATA
+Problem MODEL has 7 rows, 9 columns and 35 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-4) rows, 5 (-4) columns and 9 (-26) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 4.7050271e-05 ( 0.0047050271%) - largest zero change 0
+0  Obj 47.100466 Primal inf 8.999997 (3) Dual inf 0.99995195 (1)
+4  Obj 52.000744
+Optimal - objective value 52
+After Postsolve, objective 52, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 52 - 4 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ab2d9292ee48430fa23f674367254ec7-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ab2d9292ee48430fa23f674367254ec7-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 49 RHS
+At line 57 BOUNDS
+At line 65 ENDATA
+Problem MODEL has 7 rows, 7 columns and 29 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-7) columns and 0 (-29) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 53
+After Postsolve, objective 53, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 53 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6901702925b942bcbcb461e59a3f6874-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6901702925b942bcbcb461e59a3f6874-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 25 RHS
+At line 30 BOUNDS
+At line 36 ENDATA
+Problem MODEL has 4 rows, 5 columns and 10 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 1 (-3) rows, 2 (-3) columns and 2 (-8) elements
+0  Obj 44.1 Primal inf 0.09999914 (1) Dual inf 0.999999 (1)
+1  Obj 44
+Optimal - objective value 44
+After Postsolve, objective 44, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 44 - 1 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6a0b4b24d21649d3aa9ce94f462c8250-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6a0b4b24d21649d3aa9ce94f462c8250-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 32 RHS
+At line 38 BOUNDS
+At line 45 ENDATA
+Problem MODEL has 5 rows, 6 columns and 15 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-6) columns and 0 (-15) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 48
+After Postsolve, objective 48, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 48 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/bc753a96ca62494eba0b66fd98e0760e-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/bc753a96ca62494eba0b66fd98e0760e-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 29 RHS
+At line 36 BOUNDS
+At line 41 ENDATA
+Problem MODEL has 6 rows, 4 columns and 13 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-4) columns and 0 (-13) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 184
+After Postsolve, objective 184, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 184 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e5b0e17f76fe4759ba4af17fed7511a1-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e5b0e17f76fe4759ba4af17fed7511a1-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 54 RHS
+At line 63 BOUNDS
+At line 72 ENDATA
+Problem MODEL has 8 rows, 8 columns and 32 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 5 (-3) rows, 5 (-3) columns and 17 (-15) elements
+0  Obj 20.899999 Primal inf 121.3 (5)
+5  Obj 62
+Optimal - objective value 62
+After Postsolve, objective 62, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 62 - 5 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c7946b0a99c44cfd936676a3bc15beaa-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c7946b0a99c44cfd936676a3bc15beaa-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 47 RHS
+At line 55 BOUNDS
+At line 64 ENDATA
+Problem MODEL has 7 rows, 8 columns and 26 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-8) columns and 0 (-26) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 78
+After Postsolve, objective 78, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 78 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/924e246bef154baf8d19044fcc8dc16f-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/924e246bef154baf8d19044fcc8dc16f-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 25 RHS
+At line 31 BOUNDS
+At line 36 ENDATA
+Problem MODEL has 5 rows, 4 columns and 10 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-4) columns and 0 (-10) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 39
+After Postsolve, objective 39, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 39 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b7bc9d08fe8244d0993ff87310cbcd96-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b7bc9d08fe8244d0993ff87310cbcd96-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 61 RHS
+At line 71 BOUNDS
+At line 79 ENDATA
+Problem MODEL has 9 rows, 7 columns and 39 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-9) rows, 0 (-7) columns and 0 (-39) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 54
+After Postsolve, objective 54, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 54 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0e89b88199d24d0e8391350e037fbc20-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0e89b88199d24d0e8391350e037fbc20-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 33 RHS
+At line 39 BOUNDS
+At line 46 ENDATA
+Problem MODEL has 5 rows, 6 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-2) rows, 4 (-2) columns and 9 (-7) elements
+0  Obj 24 Primal inf 113 (3)
+3  Obj 62
+Optimal - objective value 62
+After Postsolve, objective 62, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 62 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/cb4e1e39d6e447a7bdac1053541dd6e0-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/cb4e1e39d6e447a7bdac1053541dd6e0-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 91 RHS
+At line 102 BOUNDS
+At line 116 ENDATA
+Problem MODEL has 10 rows, 13 columns and 62 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 10 (0) rows, 13 (0) columns and 44 (-18) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 7.5576617e-05 ( 0.0075576617%) - largest zero change 0
+0  Obj 0 Primal inf 1309 (10)
+10  Obj 288.00911
+Optimal - objective value 288
+Optimal objective 288 - 10 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6ecc6169c2014f6fa0962ce7812a568b-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6ecc6169c2014f6fa0962ce7812a568b-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 81 RHS
+At line 92 BOUNDS
+At line 105 ENDATA
+Problem MODEL has 10 rows, 12 columns and 53 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 9 (-1) rows, 11 (-1) columns and 42 (-11) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00018121093 ( 0.018121093%) - largest zero change 0
+0  Obj 8 Primal inf 458.99999 (9)
+10  Obj 117.67738
+Optimal - objective value 117.66667
+After Postsolve, objective 117.66667, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 117.6666667 - 10 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6eae9b335e9a4b499dfc4f0ef0c576a9-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6eae9b335e9a4b499dfc4f0ef0c576a9-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 64 RHS
+At line 75 BOUNDS
+At line 84 ENDATA
+Problem MODEL has 10 rows, 8 columns and 40 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-8) columns and 0 (-40) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 62
+After Postsolve, objective 62, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 62 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3359122f27464f7fa32aed37d6486b07-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3359122f27464f7fa32aed37d6486b07-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 73 RHS
+At line 84 BOUNDS
+At line 98 ENDATA
+Problem MODEL has 10 rows, 13 columns and 44 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 8 (-2) rows, 11 (-2) columns and 36 (-8) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00051174564 ( 0.051174564%) - largest zero change 8.5623016e-05
+0  Obj 197 Primal inf 326.99999 (8)
+10  Obj 279.51847
+Optimal - objective value 279.5
+After Postsolve, objective 279.5, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 279.5 - 10 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a586743c1c3b4e918f4beb485a51243a-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a586743c1c3b4e918f4beb485a51243a-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 39 RHS
+At line 46 BOUNDS
+At line 53 ENDATA
+Problem MODEL has 6 rows, 6 columns and 21 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-6) columns and 0 (-21) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 47
+After Postsolve, objective 47, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 47 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a3a4c42c015d4550b6e6667e6be816d3-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a3a4c42c015d4550b6e6667e6be816d3-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 77 RHS
+At line 88 BOUNDS
+At line 98 ENDATA
+Problem MODEL has 10 rows, 9 columns and 52 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-9) columns and 0 (-52) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 289
+After Postsolve, objective 289, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 289 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/88504668e1c346eebdf5d99e22448773-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/88504668e1c346eebdf5d99e22448773-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 35 RHS
+At line 42 BOUNDS
+At line 48 ENDATA
+Problem MODEL has 6 rows, 5 columns and 18 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-5) columns and 0 (-18) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 24
+After Postsolve, objective 24, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 24 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0447c4b329f247468b0430034c331722-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0447c4b329f247468b0430034c331722-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 49 RHS
+At line 58 BOUNDS
+At line 66 ENDATA
+Problem MODEL has 8 rows, 7 columns and 28 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-8) rows, 0 (-7) columns and 0 (-28) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 49
+After Postsolve, objective 49, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 49 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/4c7e314bfe4546adbfb39ec34045daa3-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/4c7e314bfe4546adbfb39ec34045daa3-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 69 RHS
+At line 80 BOUNDS
+At line 89 ENDATA
+Problem MODEL has 10 rows, 8 columns and 45 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-8) columns and 0 (-45) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 102
+After Postsolve, objective 102, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 102 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e46dcc493d304267a444c8566200e452-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e46dcc493d304267a444c8566200e452-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 66 RHS
+At line 76 BOUNDS
+At line 87 ENDATA
+Problem MODEL has 9 rows, 10 columns and 41 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-6) rows, 4 (-6) columns and 10 (-31) elements
+0  Obj 85.899999 Primal inf 22.4 (2) Dual inf 0.999999 (1)
+4  Obj 97
+Optimal - objective value 97
+After Postsolve, objective 97, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 97 - 4 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/13d71e11b41d49fc92bd8a469e018e92-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/13d71e11b41d49fc92bd8a469e018e92-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 69 RHS
+At line 80 BOUNDS
+At line 90 ENDATA
+Problem MODEL has 10 rows, 9 columns and 44 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-9) columns and 0 (-44) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 87
+After Postsolve, objective 87, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 87 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b7cca66dc9aa4e52a2d10362e0d88d3f-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b7cca66dc9aa4e52a2d10362e0d88d3f-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 22 RHS
+At line 27 BOUNDS
+At line 32 ENDATA
+Problem MODEL has 4 rows, 4 columns and 8 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-4) columns and 0 (-8) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 23
+After Postsolve, objective 23, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 23 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7602034b87074a23b5d0c8c63f690f82-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7602034b87074a23b5d0c8c63f690f82-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 20 RHS
+At line 25 BOUNDS
+At line 29 ENDATA
+Problem MODEL has 4 rows, 3 columns and 7 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-3) columns and 0 (-7) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 39
+After Postsolve, objective 39, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 39 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/8c4544da16204e87ae8a8c025f1fa1ca-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/8c4544da16204e87ae8a8c025f1fa1ca-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 46 RHS
+At line 54 BOUNDS
+At line 61 ENDATA
+Problem MODEL has 7 rows, 6 columns and 27 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-6) columns and 0 (-27) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 160
+After Postsolve, objective 160, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 160 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c3d6e0bf86e94d05ab8a5711d812a9fc-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/c3d6e0bf86e94d05ab8a5711d812a9fc-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 23 RHS
+At line 28 BOUNDS
+At line 33 ENDATA
+Problem MODEL has 4 rows, 4 columns and 9 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-4) columns and 0 (-9) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 44
+After Postsolve, objective 44, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 44 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e9e73138e6a54e558463f7a0761aa8c0-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e9e73138e6a54e558463f7a0761aa8c0-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 38 RHS
+At line 45 BOUNDS
+At line 53 ENDATA
+Problem MODEL has 6 rows, 7 columns and 19 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 4 (-2) rows, 5 (-2) columns and 12 (-7) elements
+0  Obj 35.899999 Primal inf 56.599999 (4)
+4  Obj 60
+Optimal - objective value 60
+After Postsolve, objective 60, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 60 - 4 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0ae64d8f1a0c46499e740abe7578d809-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/0ae64d8f1a0c46499e740abe7578d809-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 45 RHS
+At line 52 BOUNDS
+At line 61 ENDATA
+Problem MODEL has 6 rows, 8 columns and 25 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 5 (-1) rows, 7 (-1) columns and 18 (-7) elements
+0  Obj 165.9 Primal inf 190.3 (5)
+8  Obj 242
+Optimal - objective value 242
+After Postsolve, objective 242, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 242 - 8 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/62abc183959a4832b527f61dbe327be5-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/62abc183959a4832b527f61dbe327be5-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 51 RHS
+At line 60 BOUNDS
+At line 68 ENDATA
+Problem MODEL has 8 rows, 7 columns and 30 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-8) rows, 0 (-7) columns and 0 (-30) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 222
+After Postsolve, objective 222, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 222 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/920f2433e5874f15bea7066d30394fa9-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/920f2433e5874f15bea7066d30394fa9-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 49 RHS
+At line 59 BOUNDS
+At line 67 ENDATA
+Problem MODEL has 9 rows, 7 columns and 27 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-9) rows, 0 (-7) columns and 0 (-27) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 65
+After Postsolve, objective 65, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 65 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/477d2072931e44c0a7426b7b1cf03523-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/477d2072931e44c0a7426b7b1cf03523-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 51 RHS
+At line 59 BOUNDS
+At line 68 ENDATA
+Problem MODEL has 7 rows, 8 columns and 30 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-4) rows, 4 (-4) columns and 10 (-20) elements
+0  Obj 84 Primal inf 32.299999 (2)
+3  Obj 84
+Optimal - objective value 84
+After Postsolve, objective 84, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 84 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f74b0b84850b42038c76890b3fd3dc62-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/f74b0b84850b42038c76890b3fd3dc62-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 73 RHS
+At line 84 BOUNDS
+At line 95 ENDATA
+Problem MODEL has 10 rows, 10 columns and 47 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 10 (0) rows, 10 (0) columns and 35 (-12) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 8.3991599e-05 ( 0.0083991599%) - largest zero change 0
+0  Obj 0 Primal inf 536 (10)
+9  Obj 101.00369
+Optimal - objective value 101
+Optimal objective 101 - 9 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6e44c9b693a443d4907bc4e0790d750d-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6e44c9b693a443d4907bc4e0790d750d-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 70 RHS
+At line 81 BOUNDS
+At line 90 ENDATA
+Problem MODEL has 10 rows, 8 columns and 46 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-8) columns and 0 (-46) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 70
+After Postsolve, objective 70, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 70 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/4f2e95849bab4858bedfd8320a45c1ee-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/4f2e95849bab4858bedfd8320a45c1ee-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 60 RHS
+At line 69 BOUNDS
+At line 78 ENDATA
+Problem MODEL has 8 rows, 8 columns and 38 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 1 (-7) rows, 2 (-6) columns and 2 (-36) elements
+0  Obj 89.6 Primal inf 0.19999944 (1) Dual inf 0.999999 (1)
+1  Obj 89.5
+Optimal - objective value 89.5
+After Postsolve, objective 89.5, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 89.5 - 1 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/17f96183fa7d4955947e355b01a74ab3-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/17f96183fa7d4955947e355b01a74ab3-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 39 RHS
+At line 47 BOUNDS
+At line 54 ENDATA
+Problem MODEL has 7 rows, 6 columns and 20 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-6) columns and 0 (-20) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 227
+After Postsolve, objective 227, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 227 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a7dbcb0ca6e24436afbb6f56bfc98965-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a7dbcb0ca6e24436afbb6f56bfc98965-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 14 COLUMNS
+At line 77 RHS
+At line 87 BOUNDS
+At line 99 ENDATA
+Problem MODEL has 9 rows, 11 columns and 51 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 8 (-1) rows, 10 (-1) columns and 36 (-15) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00058674126 ( 0.058674126%) - largest zero change 8.5623016e-05
+0  Obj 17.900132 Primal inf 312.29999 (8)
+8  Obj 92.77242
+Optimal - objective value 92.75
+After Postsolve, objective 92.75, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 92.75 - 8 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/eef43fbf2caa40d9b7392c3695fd7b27-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/eef43fbf2caa40d9b7392c3695fd7b27-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 44 RHS
+At line 53 BOUNDS
+At line 60 ENDATA
+Problem MODEL has 8 rows, 6 columns and 24 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-8) rows, 0 (-6) columns and 0 (-24) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 172
+After Postsolve, objective 172, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 172 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a0cbde0093b44bfcbfa3d11bb71961f4-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/a0cbde0093b44bfcbfa3d11bb71961f4-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 17 RHS
+At line 22 BOUNDS
+At line 25 ENDATA
+Problem MODEL has 4 rows, 2 columns and 5 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-2) columns and 0 (-5) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 30
+After Postsolve, objective 30, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 30 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/5239f17c0ad34479bf56a9c6d67ff326-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/5239f17c0ad34479bf56a9c6d67ff326-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 62 RHS
+At line 71 BOUNDS
+At line 81 ENDATA
+Problem MODEL has 8 rows, 9 columns and 39 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 5 (-3) rows, 7 (-2) columns and 18 (-21) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 9.0605467e-05 ( 0.0090605467%) - largest zero change 0
+0  Obj 13 Primal inf 217 (5)
+6  Obj 93.005294
+Optimal - objective value 93
+After Postsolve, objective 93, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 93 - 6 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/834a3b0d91c94a2bb93bddd5dae4d949-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/834a3b0d91c94a2bb93bddd5dae4d949-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 41 RHS
+At line 48 BOUNDS
+At line 57 ENDATA
+Problem MODEL has 6 rows, 8 columns and 21 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 4 (-2) rows, 7 (-1) columns and 15 (-6) elements
+0  Obj 21 Primal inf 184 (4)
+4  Obj 85
+Optimal - objective value 85
+After Postsolve, objective 85, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 85 - 4 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/22f6d3c5e47b43eca3a979be39812a70-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/22f6d3c5e47b43eca3a979be39812a70-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 45 RHS
+At line 53 BOUNDS
+At line 61 ENDATA
+Problem MODEL has 7 rows, 7 columns and 25 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-7) columns and 0 (-25) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 42
+After Postsolve, objective 42, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 42 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b15d8547df1e41e09f612d250d8dab3e-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b15d8547df1e41e09f612d250d8dab3e-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 19 RHS
+At line 24 BOUNDS
+At line 28 ENDATA
+Problem MODEL has 4 rows, 3 columns and 6 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-3) columns and 0 (-6) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 199
+After Postsolve, objective 199, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 199 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/216db98409504fd791af2f31bf595e63-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/216db98409504fd791af2f31bf595e63-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 51 RHS
+At line 59 BOUNDS
+At line 69 ENDATA
+Problem MODEL has 7 rows, 9 columns and 29 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 6 (-1) rows, 8 (-1) columns and 24 (-5) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 0.00047050271 ( 0.047050271%) - largest zero change 0
+0  Obj 17 Primal inf 196.99999 (6)
+7  Obj 78.009578
+Optimal - objective value 78
+After Postsolve, objective 78, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 78 - 7 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6a207056ea9f4b97b3bf92b42ae9c273-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6a207056ea9f4b97b3bf92b42ae9c273-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 94 RHS
+At line 105 BOUNDS
+At line 119 ENDATA
+Problem MODEL has 10 rows, 13 columns and 65 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 10 (0) rows, 13 (0) columns and 61 (-4) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 5.3865444e-05 ( 0.0053865444%) - largest zero change 0
+0  Obj 0 Primal inf 655 (10)
+11  Obj 131.40297
+Optimal - objective value 131.4
+Optimal objective 131.4 - 11 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/54150c724b6c420889e8da8bc24b637c-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/54150c724b6c420889e8da8bc24b637c-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 98 RHS
+At line 109 BOUNDS
+At line 123 ENDATA
+Problem MODEL has 10 rows, 13 columns and 69 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 10 (0) rows, 13 (0) columns and 57 (-12) elements
+Perturbing problem by 0.001% of 1 - largest nonzero change 8.5707874e-05 ( 0.0085707874%) - largest zero change 0
+0  Obj 0 Primal inf 447 (10)
+10  Obj 86.602853
+Optimal - objective value 86.6
+Optimal objective 86.6 - 10 iterations time 0.002
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/295fee3282054e1eb571ec11c7877396-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/295fee3282054e1eb571ec11c7877396-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 21 RHS
+At line 26 BOUNDS
+At line 30 ENDATA
+Problem MODEL has 4 rows, 3 columns and 8 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-3) columns and 0 (-8) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 198
+After Postsolve, objective 198, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 198 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3a0ce4dc992741d5b78758e01520b6c5-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/3a0ce4dc992741d5b78758e01520b6c5-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 28 RHS
+At line 34 BOUNDS
+At line 39 ENDATA
+Problem MODEL has 5 rows, 4 columns and 13 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-4) columns and 0 (-13) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 216
+After Postsolve, objective 216, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 216 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/27838c691c574c76bec95dea63d76482-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/27838c691c574c76bec95dea63d76482-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 47 RHS
+At line 56 BOUNDS
+At line 63 ENDATA
+Problem MODEL has 8 rows, 6 columns and 27 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-8) rows, 0 (-6) columns and 0 (-27) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 34
+After Postsolve, objective 34, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 34 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/988ee89f36054711b3b8f2fe3f112a73-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/988ee89f36054711b3b8f2fe3f112a73-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 33 RHS
+At line 39 BOUNDS
+At line 46 ENDATA
+Problem MODEL has 5 rows, 6 columns and 16 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-6) columns and 0 (-16) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 61.5
+After Postsolve, objective 61.5, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 61.5 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/fff5483278e34d2f961ac2c0b3ccbfee-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/fff5483278e34d2f961ac2c0b3ccbfee-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 27 RHS
+At line 32 BOUNDS
+At line 39 ENDATA
+Problem MODEL has 4 rows, 6 columns and 11 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-1) rows, 5 (-1) columns and 9 (-2) elements
+0  Obj 31 Primal inf 89.999997 (3)
+3  Obj 63.666667
+Optimal - objective value 63.666667
+After Postsolve, objective 63.666667, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 63.66666667 - 3 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ea495e56996f411eb8093303772d2bd1-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/ea495e56996f411eb8093303772d2bd1-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 10 COLUMNS
+At line 26 RHS
+At line 32 BOUNDS
+At line 37 ENDATA
+Problem MODEL has 5 rows, 4 columns and 11 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-5) rows, 0 (-4) columns and 0 (-11) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 161
+After Postsolve, objective 161, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 161 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/2e3e75ca354f4413b1aae2d507b25e97-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/2e3e75ca354f4413b1aae2d507b25e97-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 23 RHS
+At line 28 BOUNDS
+At line 33 ENDATA
+Problem MODEL has 4 rows, 4 columns and 9 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-4) rows, 0 (-4) columns and 0 (-9) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 196
+After Postsolve, objective 196, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 196 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/9ea22736be464442886c5d48811a2fce-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/9ea22736be464442886c5d48811a2fce-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 37 RHS
+At line 44 BOUNDS
+At line 51 ENDATA
+Problem MODEL has 6 rows, 6 columns and 19 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-6) columns and 0 (-19) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 71
+After Postsolve, objective 71, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 71 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e401e7f5ce4d4d319709f5c257bcafd7-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e401e7f5ce4d4d319709f5c257bcafd7-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 15 COLUMNS
+At line 79 RHS
+At line 90 BOUNDS
+At line 101 ENDATA
+Problem MODEL has 10 rows, 10 columns and 53 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-10) rows, 0 (-10) columns and 0 (-53) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 95
+After Postsolve, objective 95, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 95 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/91d441a603704b9996187b4096f27cc3-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/91d441a603704b9996187b4096f27cc3-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 36 RHS
+At line 44 BOUNDS
+At line 50 ENDATA
+Problem MODEL has 7 rows, 5 columns and 18 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-7) rows, 0 (-5) columns and 0 (-18) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 209
+After Postsolve, objective 209, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 209 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6a6209165f6848329a38d726548add4e-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/6a6209165f6848329a38d726548add4e-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 12 COLUMNS
+At line 52 RHS
+At line 60 BOUNDS
+At line 69 ENDATA
+Problem MODEL has 7 rows, 8 columns and 31 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 4 (-3) rows, 5 (-3) columns and 13 (-18) elements
+0  Obj 205.9 Primal inf 136.3 (4)
+5  Obj 244
+Optimal - objective value 244
+After Postsolve, objective 244, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 244 - 5 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b311bee1b5de414f9feb9fb184043515-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/b311bee1b5de414f9feb9fb184043515-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 9 COLUMNS
+At line 27 RHS
+At line 32 BOUNDS
+At line 39 ENDATA
+Problem MODEL has 4 rows, 6 columns and 11 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 3 (-1) rows, 5 (-1) columns and 9 (-2) elements
+0  Obj 19 Primal inf 82.999997 (3)
+6  Obj 60.5
+Optimal - objective value 60.5
+After Postsolve, objective 60.5, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 60.5 - 6 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/94f5b89ae0044f059014550bb0f910be-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/94f5b89ae0044f059014550bb0f910be-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 11 COLUMNS
+At line 29 RHS
+At line 36 BOUNDS
+At line 41 ENDATA
+Problem MODEL has 6 rows, 4 columns and 13 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-6) rows, 0 (-4) columns and 0 (-13) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 37
+After Postsolve, objective 37, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 37 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e4d2dc5175304ed1bdb0681f03902de5-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/e4d2dc5175304ed1bdb0681f03902de5-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 46 RHS
+At line 55 BOUNDS
+At line 62 ENDATA
+Problem MODEL has 8 rows, 6 columns and 26 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-8) rows, 0 (-6) columns and 0 (-26) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 75
+After Postsolve, objective 75, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 75 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+Welcome to the CBC MILP Solver 
+Version: 2.10.3 
+Build Date: Dec 15 2019 
+
+command line - /Users/nhiebl/Library/Python/3.9/lib/python/site-packages/pulp/apis/../solverdir/cbc/osx/i64/cbc /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7a0579646cf7429a9bebd08ef78317cb-pulp.mps -timeMode elapsed -branch -printingOptions all -solution /var/folders/z7/wqm2dz8d4gs3hgj0x7tglmlr0000gn/T/7a0579646cf7429a9bebd08ef78317cb-pulp.sol (default strategy 1)
+At line 2 NAME          MODEL
+At line 3 ROWS
+At line 13 COLUMNS
+At line 47 RHS
+At line 56 BOUNDS
+At line 64 ENDATA
+Problem MODEL has 8 rows, 7 columns and 26 elements
+Coin0008I MODEL read with 0 errors
+Option for timeMode changed from cpu to elapsed
+Presolve 0 (-8) rows, 0 (-7) columns and 0 (-26) elements
+Empty problem - 0 rows, 0 columns and 0 elements
+Optimal - objective value 88
+After Postsolve, objective 88, infeasibilities - dual 0 (0), primal 0 (0)
+Optimal objective 88 - 0 iterations time 0.002, Presolve 0.00
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       0.00   (Wallclock seconds):       0.00
+
+PASS! [p1 s1] got result: 7
+PASS! [p1 real] got result: 375
+TESTME 10.0
+solved 0 / 3
+TESTME 12.0
+solved 1 / 3
+TESTME 11.0
+solved 2 / 3
+PASS! [p2 s1] got result: 33
+TESTME 80.0
+solved 0 / 154
+TESTME 240.59999999999997
+solved 1 / 154
+TESTME 99.0
+solved 2 / 154
+TESTME 25.0
+solved 3 / 154
+TESTME 198.0
+solved 4 / 154
+TESTME 55.0
+solved 5 / 154
+TESTME 77.0
+solved 6 / 154
+TESTME 169.0
+solved 7 / 154
+TESTME 100.0000003
+solved 8 / 154
+TESTME 11.0
+solved 9 / 154
+TESTME 84.0
+solved 10 / 154
+TESTME 206.0
+solved 11 / 154
+TESTME 76.0
+solved 12 / 154
+TESTME 52.0
+solved 13 / 154
+TESTME 99.0
+solved 14 / 154
+TESTME 57.0
+solved 15 / 154
+TESTME 56.0
+solved 16 / 154
+TESTME 219.0
+solved 17 / 154
+TESTME 91.0
+solved 18 / 154
+TESTME 73.0
+solved 19 / 154
+TESTME 58.0
+solved 20 / 154
+TESTME 183.0
+solved 21 / 154
+TESTME 31.0
+solved 22 / 154
+TESTME 318.16666169999996
+solved 23 / 154
+TESTME 145.1428575
+solved 24 / 154
+TESTME 85.0
+solved 25 / 154
+TESTME 219.0
+solved 26 / 154
+TESTME 47.0
+solved 27 / 154
+TESTME 70.5
+solved 28 / 154
+TESTME 202.0
+solved 29 / 154
+TESTME 158.0
+solved 30 / 154
+TESTME 54.0
+solved 31 / 154
+TESTME 47.0
+solved 32 / 154
+TESTME 14.0
+solved 33 / 154
+TESTME 60.0
+solved 34 / 154
+TESTME 91.5
+solved 35 / 154
+TESTME 94.0
+solved 36 / 154
+TESTME 57.0
+solved 37 / 154
+TESTME 102.33333239999999
+solved 38 / 154
+TESTME 42.0
+solved 39 / 154
+TESTME 24.0
+solved 40 / 154
+TESTME 53.0
+solved 41 / 154
+TESTME 95.0
+solved 42 / 154
+TESTME 93.0
+solved 43 / 154
+TESTME 44.0
+solved 44 / 154
+TESTME 41.0
+solved 45 / 154
+TESTME 129.1333333
+solved 46 / 154
+TESTME 92.0
+solved 47 / 154
+TESTME 70.0
+solved 48 / 154
+TESTME 100.0
+solved 49 / 154
+TESTME 39.0
+solved 50 / 154
+TESTME 70.0
+solved 51 / 154
+TESTME 172.0
+solved 52 / 154
+TESTME 229.0
+solved 53 / 154
+TESTME 51.0
+solved 54 / 154
+TESTME 1.0
+solved 55 / 154
+TESTME 69.0
+solved 56 / 154
+TESTME 33.0
+solved 57 / 154
+TESTME 262.0
+solved 58 / 154
+TESTME 96.0
+solved 59 / 154
+TESTME 68.0
+solved 60 / 154
+TESTME 56.0
+solved 61 / 154
+TESTME 62.333333399999994
+solved 62 / 154
+TESTME 58.0
+solved 63 / 154
+TESTME 61.0
+solved 64 / 154
+TESTME 194.5
+solved 65 / 154
+TESTME 52.0
+solved 66 / 154
+TESTME 133.0
+solved 67 / 154
+TESTME 80.0
+solved 68 / 154
+TESTME 103.0
+solved 69 / 154
+TESTME 280.0
+solved 70 / 154
+TESTME 51.0
+solved 71 / 154
+TESTME 87.0
+solved 72 / 154
+TESTME 25.0
+solved 73 / 154
+TESTME 52.0
+solved 74 / 154
+TESTME 118.66666763000002
+solved 75 / 154
+TESTME 102.0
+solved 76 / 154
+TESTME 53.0
+solved 77 / 154
+TESTME 73.75
+solved 78 / 154
+TESTME 239.0
+solved 79 / 154
+TESTME 72.0
+solved 80 / 154
+TESTME 71.0
+solved 81 / 154
+TESTME 45.0
+solved 82 / 154
+TESTME 42.0
+solved 83 / 154
+TESTME 20.0
+solved 84 / 154
+TESTME 82.0
+solved 85 / 154
+TESTME 186.0
+solved 86 / 154
+TESTME 100.0
+solved 87 / 154
+TESTME 66.2
+solved 88 / 154
+TESTME 44.0
+solved 89 / 154
+TESTME 4.0
+solved 90 / 154
+TESTME 65.0
+solved 91 / 154
+TESTME 53.0
+solved 92 / 154
+TESTME 162.0
+solved 93 / 154
+TESTME 108.0
+solved 94 / 154
+TESTME 52.0
+solved 95 / 154
+TESTME 53.0
+solved 96 / 154
+TESTME 44.0
+solved 97 / 154
+TESTME 48.0
+solved 98 / 154
+TESTME 184.0
+solved 99 / 154
+TESTME 62.0
+solved 100 / 154
+TESTME 78.0
+solved 101 / 154
+TESTME 39.0
+solved 102 / 154
+TESTME 54.0
+solved 103 / 154
+TESTME 62.0
+solved 104 / 154
+TESTME 288.0
+solved 105 / 154
+TESTME 117.66666570000001
+solved 106 / 154
+TESTME 62.0
+solved 107 / 154
+TESTME 279.5
+solved 108 / 154
+TESTME 47.0
+solved 109 / 154
+TESTME 289.0
+solved 110 / 154
+TESTME 24.0
+solved 111 / 154
+TESTME 49.0
+solved 112 / 154
+TESTME 102.0
+solved 113 / 154
+TESTME 97.0
+solved 114 / 154
+TESTME 87.0
+solved 115 / 154
+TESTME 23.0
+solved 116 / 154
+TESTME 39.0
+solved 117 / 154
+TESTME 160.0
+solved 118 / 154
+TESTME 44.0
+solved 119 / 154
+TESTME 60.0000004
+solved 120 / 154
+TESTME 242.0
+solved 121 / 154
+TESTME 222.0
+solved 122 / 154
+TESTME 65.0
+solved 123 / 154
+TESTME 84.00000033
+solved 124 / 154
+TESTME 101.0
+solved 125 / 154
+TESTME 70.0
+solved 126 / 154
+TESTME 89.5
+solved 127 / 154
+TESTME 227.0
+solved 128 / 154
+TESTME 92.75
+solved 129 / 154
+TESTME 172.0
+solved 130 / 154
+TESTME 30.0
+solved 131 / 154
+TESTME 93.0
+solved 132 / 154
+TESTME 85.0
+solved 133 / 154
+TESTME 42.0
+solved 134 / 154
+TESTME 199.0
+solved 135 / 154
+TESTME 78.0
+solved 136 / 154
+TESTME 131.39999999999998
+solved 137 / 154
+TESTME 86.60000000000001
+solved 138 / 154
+TESTME 198.0
+solved 139 / 154
+TESTME 216.0
+solved 140 / 154
+TESTME 34.0
+solved 141 / 154
+TESTME 61.5
+solved 142 / 154
+TESTME 63.6666666
+solved 143 / 154
+TESTME 161.0
+solved 144 / 154
+TESTME 196.0
+solved 145 / 154
+TESTME 71.0
+solved 146 / 154
+TESTME 95.0
+solved 147 / 154
+TESTME 209.0
+solved 148 / 154
+TESTME 244.0
+solved 149 / 154
+TESTME 60.5
+solved 150 / 154
+TESTME 37.0
+solved 151 / 154
+TESTME 75.0
+solved 152 / 154
+TESTME 88.0
+solved 153 / 154
+FAIL! [p2 real] expected: 0, but got: 15342.90951926
+

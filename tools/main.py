@@ -9,7 +9,7 @@ def processInput(data):
 
   return out
 
-def main(raw, part):
+def main(raw, part, real):
   total = 0
 
   data = processInput(raw)
@@ -24,7 +24,7 @@ def main(raw, part):
     return total
 
 if __name__ == '__main__':
-  test('p1 s1', 0, main(readFileName('s.txt'), 1))
-  test('p1 real', 0, main(readFileName('r.txt'), 1))
-  test('p2 s1', 0, main(readFileName('s.txt'), 2))
-  test('p2 real', 0, main(readFileName('r.txt'), 2))
+  test('p1 s1', 0, main(readFileName('s.txt'), 1, False))
+  test('p1 real', 0, main(readFileName('r.txt'), 1, True))
+  test('p2 s1', 0, main(readFileName('s.txt'), 2, False))
+  test('p2 real', 0, main(readFileName('r.txt'), 2, True))

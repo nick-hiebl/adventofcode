@@ -1,8 +1,4 @@
-const { toInt } = require("../utils");
-
-const print = (...arguments) => {
-  console.log(...arguments);
-};
+const { toInt } = require("../../utils");
 
 let example = ``.split('\n').filter(t => !!t);
 
@@ -16,4 +12,4 @@ for (const line of lines) {
   
 }
 
-print(total);
+console.log(total);
